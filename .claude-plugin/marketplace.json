@@ -1,0 +1,27 @@
+{
+  "name": "brand-building-skills",
+  "owner": {
+    "name": "Arnab Bag",
+    "url": "https://github.com/arnabbagxd"
+  },
+  "metadata": {
+    "description": "Brand building skills for AI agents — strategy, positioning, naming, and audit",
+    "version": "1.2.0",
+    "repository": "https://github.com/arnabbagxd/brand-building-skills"
+  },
+  "plugins": [
+    {
+      "name": "brand-building-skills",
+      "description": "Brand context foundation plus the eval-backed brand skills: strategy, positioning, audit, and naming",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/brand-context",
+        "./skills/brand-strategy",
+        "./skills/brand-positioning",
+        "./skills/brand-audit",
+        "./skills/brand-naming"
+      ]
+    }
+  ]
+}
